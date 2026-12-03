@@ -26,26 +26,26 @@ Passionate about building practical software solutions, machine learning applica
 
 ### Programming Languages
 
-<p>   \<img src="[https://skillicons.dev/icons?i=python,js](https://skillicons.dev/icons?i=python,js)" /> \</p>
+<p>   <img src="[https://skillicons.dev/icons?i=python,js](https://skillicons.dev/icons?i=python,js)" /> </p>
 
 ### Frontend Development
 
-<p>   \<img src="[https://skillicons.dev/icons?i=html,css,react](https://skillicons.dev/icons?i=html,css,react)" /> \</p>
+<p>   <img src="[https://skillicons.dev/icons?i=html,css,react](https://skillicons.dev/icons?i=html,css,react)" /> </p>
 
 ### Backend Development
 
-<p>   \<img src="[https://skillicons.dev/icons?i=nodejs,express](https://skillicons.dev/icons?i=nodejs,express)" /> \</p>
+<p>   <img src="[https://skillicons.dev/icons?i=nodejs,express](https://skillicons.dev/icons?i=nodejs,express)" /> </p>
 
 ### AI & Machine Learning
 
-<p>   \<img src="[https://skillicons.dev/icons?i=tensorflow,opencv,sklearn](https://skillicons.dev/icons?i=tensorflow,opencv,sklearn)" /> \</p>
+<p>   <img src="[https://skillicons.dev/icons?i=tensorflow,opencv,sklearn](https://skillicons.dev/icons?i=tensorflow,opencv,sklearn)" /> </p>
 
 ### Database
 
-<p>   \<img src="[https://skillicons.dev/icons?i=mysql,sqlite](https://skillicons.dev/icons?i=mysql,sqlite)" /> \</p>
+<p>   <img src="[https://skillicons.dev/icons?i=mysql,sqlite](https://skillicons.dev/icons?i=mysql,sqlite)" /> </p>
 
 ### Tools & Platforms
-<p>   \<img src="[https://skillicons.dev/icons?i=git,github,vscode,aws,vercel](https://skillicons.dev/icons?i=git,github,vscode,aws,vercel)" /> \</p>
+<p>   <img src="[https://skillicons.dev/icons?i=git,github,vscode,aws,vercel](https://skillicons.dev/icons?i=git,github,vscode,aws,vercel)" /> </p>
 
 ---
 
