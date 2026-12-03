@@ -1,0 +1,23 @@
+<svg width="960" height="24" viewBox="0 0 960 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="lineBase" x1="0" y1="12" x2="960" y2="12" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B1120" stop-opacity="0" />
+      <stop offset="50%" stop-color="#1E293B" stop-opacity="1" />
+      <stop offset="100%" stop-color="#0B1120" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="glowPulse" x1="0" y1="12" x2="220" y2="12" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0" />
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="1" />
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <style>
+    @keyframes glide {
+      0% { transform: translateX(-220px); }
+      100% { transform: translateX(960px); }
+    }
+    .pulse-bar { animation: glide 3.6s ease-in-out infinite; }
+  </style>
+  <rect x="0" y="11" width="960" height="2" fill="url(#lineBase)" />
+  <rect class="pulse-bar" x="0" y="10.5" width="220" height="3" rx="1.5" fill="url(#glowPulse)" />
+</svg>

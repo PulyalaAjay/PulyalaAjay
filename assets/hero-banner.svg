@@ -1,0 +1,174 @@
+<svg width="960" height="320" viewBox="0 0 960 320" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="960" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#070C17" />
+      <stop offset="55%" stop-color="#0B1120" />
+      <stop offset="100%" stop-color="#0F172A" />
+    </linearGradient>
+    <radialGradient id="cyanGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(760 120) rotate(135) scale(340 240)">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.24" />
+      <stop offset="55%" stop-color="#0EA5E9" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#0B1120" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="indigoGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(180 260) rotate(20) scale(300 180)">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#0B1120" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="accentLine" x1="0" y1="0" x2="960" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0" />
+      <stop offset="30%" stop-color="#38BDF8" stop-opacity="0.9" />
+      <stop offset="70%" stop-color="#818CF8" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="nameGrad" x1="60" y1="120" x2="620" y2="120" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F8FAFC" />
+      <stop offset="70%" stop-color="#E0F2FE" />
+      <stop offset="100%" stop-color="#38BDF8" />
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1E293B" stroke-width="0.7" stroke-opacity="0.55" />
+    </pattern>
+    <clipPath id="cardClip">
+      <rect x="2" y="2" width="956" height="316" rx="18" />
+    </clipPath>
+  </defs>
+
+  <style>
+    .title {
+      font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif;
+      font-weight: 800;
+      letter-spacing: -0.5px;
+    }
+    .sub {
+      font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif;
+      font-weight: 600;
+    }
+    .mono {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    }
+    @keyframes floatSlow {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-8px); }
+    }
+    @keyframes pulseDot {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.4; transform: scale(1.35); }
+    }
+    @keyframes beamMove {
+      0% { transform: translateX(-420px); }
+      100% { transform: translateX(960px); }
+    }
+    @keyframes orbitSpin {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+    @keyframes orbitSpinRev {
+      from { transform: rotate(360deg); }
+      to { transform: rotate(0deg); }
+    }
+    @keyframes fadeSlide {
+      0% { opacity: 0; transform: translateY(10px); }
+      100% { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes waveDrift {
+      0%, 100% { transform: translateX(0px); }
+      50% { transform: translateX(-30px); }
+    }
+    .float-1 { animation: floatSlow 5.5s ease-in-out infinite; }
+    .float-2 { animation: floatSlow 7s ease-in-out infinite 1.2s; }
+    .pulse-dot {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: pulseDot 2s ease-in-out infinite;
+    }
+    .beam { animation: beamMove 4.5s linear infinite; }
+    .orbit-outer {
+      transform-origin: 790px 158px;
+      animation: orbitSpin 22s linear infinite;
+    }
+    .orbit-inner {
+      transform-origin: 790px 158px;
+      animation: orbitSpinRev 14s linear infinite;
+    }
+    .hero-in { animation: fadeSlide 0.9s ease-out forwards; }
+    .wave-anim { animation: waveDrift 8s ease-in-out infinite; }
+  </style>
+
+  <g clip-path="url(#cardClip)">
+    <rect width="960" height="320" fill="url(#bgGrad)" />
+    <rect width="960" height="320" fill="url(#grid)" />
+    <rect width="960" height="320" fill="url(#cyanGlow)" />
+    <rect width="960" height="320" fill="url(#indigoGlow)" />
+
+    <!-- Animated top scan beam -->
+    <rect class="beam" x="0" y="2" width="320" height="2" fill="url(#accentLine)" />
+
+    <!-- Right-side animated orbital tech emblem -->
+    <g opacity="0.95">
+      <circle cx="790" cy="158" r="96" stroke="#1E293B" stroke-width="1.5" stroke-dasharray="6 6" />
+      <g class="orbit-outer">
+        <circle cx="790" cy="158" r="80" stroke="#38BDF8" stroke-opacity="0.35" stroke-width="1.5" stroke-dasharray="18 10" />
+        <circle cx="790" cy="78" r="5" fill="#38BDF8" />
+        <circle cx="870" cy="158" r="4" fill="#818CF8" />
+      </g>
+      <g class="orbit-inner">
+        <circle cx="790" cy="158" r="56" stroke="#818CF8" stroke-opacity="0.4" stroke-width="1.5" stroke-dasharray="10 8" />
+        <circle cx="734" cy="158" r="4" fill="#38BDF8" />
+      </g>
+      <!-- Center AK monogram matching portfolio navbar -->
+      <rect x="756" y="124" width="68" height="68" rx="16" fill="#0F172A" stroke="#38BDF8" stroke-width="2" />
+      <text x="790" y="167" text-anchor="middle" fill="#F8FAFC" font-size="28" class="title">AK</text>
+    </g>
+
+    <!-- Floating micro-code badges -->
+    <g class="float-1" opacity="0.85">
+      <rect x="652" y="42" width="106" height="26" rx="13" fill="#0F172A" stroke="#1E293B" />
+      <text x="705" y="59" text-anchor="middle" fill="#38BDF8" font-size="11" class="mono">&lt;React.js /&gt;</text>
+    </g>
+    <g class="float-2" opacity="0.85">
+      <rect x="812" y="248" width="108" height="26" rx="13" fill="#0F172A" stroke="#1E293B" />
+      <text x="866" y="265" text-anchor="middle" fill="#818CF8" font-size="11" class="mono">def ai_ml():</text>
+    </g>
+
+    <!-- Left Content Block -->
+    <g class="hero-in">
+      <!-- Status & Location Pills -->
+      <rect x="52" y="42" width="160" height="28" rx="14" fill="#0F172A" stroke="#1E293B" />
+      <text x="132" y="60" text-anchor="middle" fill="#94A3B8" font-size="12" class="sub">Hyderabad, India</text>
+
+      <rect x="224" y="42" width="256" height="28" rx="14" fill="#082F49" fill-opacity="0.65" stroke="#0EA5E9" stroke-opacity="0.55" />
+      <circle cx="242" cy="56" r="4" fill="#38BDF8" class="pulse-dot" />
+      <text x="358" y="60" text-anchor="middle" fill="#38BDF8" font-size="12" class="sub">Open to Full-Stack &amp; AI/ML Roles</text>
+
+      <!-- Main Name -->
+      <text x="52" y="128" fill="url(#nameGrad)" font-size="44" class="title">Pulyala Ajay Kumar</text>
+
+      <!-- Tagline -->
+      <text x="54" y="164" fill="#38BDF8" font-size="18" class="sub">Full-Stack Developer  |  Python  |  React.js  |  AI &amp; ML</text>
+
+      <!-- Short Impact Statement -->
+      <text x="54" y="198" fill="#94A3B8" font-size="14" class="sub">B.Tech AI &amp; ML Graduate (8.09 CGPA) · 300+ Hours of Full-Stack &amp; ML Building</text>
+
+      <!-- Highlight Chips -->
+      <g>
+        <rect x="54" y="224" width="178" height="30" rx="8" fill="#0F172A" stroke="#1E293B" />
+        <text x="143" y="243" text-anchor="middle" fill="#E2E8F0" font-size="12" class="mono">SIH 2024 Finalist</text>
+
+        <rect x="244" y="224" width="204" height="30" rx="8" fill="#0F172A" stroke="#1E293B" />
+        <text x="346" y="243" text-anchor="middle" fill="#E2E8F0" font-size="12" class="mono">HackerRank Python Top 5%</text>
+
+        <rect x="460" y="224" width="166" height="30" rx="8" fill="#0F172A" stroke="#1E293B" />
+        <text x="543" y="243" text-anchor="middle" fill="#38BDF8" font-size="12" class="mono">FastAPI (Learning)</text>
+      </g>
+    </g>
+
+    <!-- Bottom animated wave -->
+    <g class="wave-anim" opacity="0.45">
+      <path d="M0 296 Q 160 278 320 296 T 640 296 T 960 296 T 1280 296 V 322 H 0 Z" fill="#0EA5E9" fill-opacity="0.18" />
+      <path d="M0 304 Q 180 288 360 304 T 720 304 T 1080 304 V 322 H 0 Z" fill="#38BDF8" fill-opacity="0.16" />
+    </g>
+  </g>
+
+  <!-- Card Border -->
+  <rect x="1.5" y="1.5" width="957" height="317" rx="18" stroke="#1E293B" stroke-width="1.5" />
+</svg>

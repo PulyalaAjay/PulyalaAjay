@@ -1,0 +1,39 @@
+<svg width="960" height="120" viewBox="0 0 960 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="wave1" x1="0" y1="0" x2="960" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B1120" />
+      <stop offset="50%" stop-color="#0EA5E9" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#0B1120" />
+    </linearGradient>
+    <linearGradient id="wave2" x1="0" y1="0" x2="960" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0EA5E9" stop-opacity="0.22" />
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.48" />
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0.28" />
+    </linearGradient>
+  </defs>
+  <style>
+    .txt {
+      font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif;
+      font-weight: 600;
+    }
+    @keyframes drift1 {
+      0%, 100% { transform: translateX(0px); }
+      50% { transform: translateX(-40px); }
+    }
+    @keyframes drift2 {
+      0%, 100% { transform: translateX(-40px); }
+      50% { transform: translateX(0px); }
+    }
+    .w1 { animation: drift1 9s ease-in-out infinite; }
+    .w2 { animation: drift2 7s ease-in-out infinite; }
+  </style>
+  <rect width="960" height="120" rx="14" fill="#0B1120" />
+  <g class="w1">
+    <path d="M0 58 Q 160 28 320 58 T 640 58 T 960 58 T 1280 58 V 124 H 0 Z" fill="url(#wave1)" />
+  </g>
+  <g class="w2">
+    <path d="M0 72 Q 180 44 360 72 T 720 72 T 1080 72 V 124 H 0 Z" fill="url(#wave2)" />
+  </g>
+  <text x="480" y="64" text-anchor="middle" fill="#F8FAFC" font-size="16" class="txt">Engineering Practical Software Across Web &amp; AI/ML</text>
+  <text x="480" y="88" text-anchor="middle" fill="#38BDF8" font-size="12.5" class="txt">ajay-kumar-portfolio-phi.vercel.app  ·  ajaytrpx@gmail.com</text>
+</svg>
