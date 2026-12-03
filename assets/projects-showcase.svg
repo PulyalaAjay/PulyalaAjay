@@ -1,0 +1,146 @@
+<svg width="960" height="215" viewBox="0 0 960 215" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="cardBg" x1="0" y1="0" x2="0" y2="215" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0F172A" />
+      <stop offset="100%" stop-color="#090F1D" />
+    </linearGradient>
+    <linearGradient id="beam" x1="0" y1="0" x2="140" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0" />
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="1" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="beamViolet" x1="0" y1="0" x2="140" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#818CF8" stop-opacity="0" />
+      <stop offset="50%" stop-color="#818CF8" stop-opacity="1" />
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="beamEmerald" x1="0" y1="0" x2="140" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0" />
+      <stop offset="50%" stop-color="#10B981" stop-opacity="1" />
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0" />
+    </linearGradient>
+    <clipPath id="c1"><rect x="2" y="2" width="302" height="211" rx="14" /></clipPath>
+    <clipPath id="c2"><rect x="329" y="2" width="302" height="211" rx="14" /></clipPath>
+    <clipPath id="c3"><rect x="656" y="2" width="302" height="211" rx="14" /></clipPath>
+  </defs>
+
+  <style>
+    .ttl {
+      font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif;
+      font-weight: 700;
+    }
+    .sub {
+      font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif;
+      font-weight: 500;
+    }
+    .mono {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-weight: 600;
+    }
+    @keyframes scan1 {
+      0% { transform: translateX(-140px); }
+      100% { transform: translateX(310px); }
+    }
+    @keyframes pulse {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.35; transform: scale(1.4); }
+    }
+    @keyframes floatIcon {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-4px); }
+    }
+    @keyframes eyeScan {
+      0%, 100% { transform: scaleY(1); }
+      50% { transform: scaleY(0.3); }
+    }
+    .s1 { animation: scan1 3.4s linear infinite; }
+    .s2 { animation: scan1 3.4s linear infinite 1.1s; }
+    .s3 { animation: scan1 3.4s linear infinite 2.2s; }
+    .dot { transform-box: fill-box; transform-origin: center; animation: pulse 1.8s ease-in-out infinite; }
+    .ico { animation: floatIcon 3.2s ease-in-out infinite; }
+    .eye { transform-box: fill-box; transform-origin: center; animation: eyeScan 2.4s ease-in-out infinite; }
+  </style>
+
+  <!-- CARD 1: Zomato - Tasty Kitchens -->
+  <g clip-path="url(#c1)">
+    <rect x="2" y="2" width="302" height="211" rx="14" fill="url(#cardBg)" />
+    <rect class="s1" x="2" y="2" width="140" height="2.5" fill="url(#beam)" />
+    <!-- Status Badge -->
+    <rect x="22" y="22" width="76" height="24" rx="12" fill="#082F49" stroke="#0EA5E9" stroke-opacity="0.5" />
+    <circle cx="36" cy="34" r="3.5" fill="#38BDF8" class="dot" />
+    <text x="66" y="38" text-anchor="middle" fill="#38BDF8" font-size="10.5" class="mono">LIVE APP</text>
+    <!-- Animated UI Icon -->
+    <g class="ico">
+      <rect x="244" y="20" width="40" height="40" rx="10" fill="#0B1120" stroke="#1E293B" />
+      <rect x="252" y="30" width="24" height="5" rx="2.5" fill="#38BDF8" />
+      <rect x="252" y="39" width="16" height="4" rx="2" fill="#64748B" />
+      <rect x="252" y="46" width="20" height="4" rx="2" fill="#1E293B" />
+    </g>
+    <text x="22" y="88" fill="#F8FAFC" font-size="17" class="ttl">Zomato – Tasty Kitchens</text>
+    <text x="22" y="114" fill="#94A3B8" font-size="12.5" class="sub">Responsive food discovery React app</text>
+    <!-- Tech Pills -->
+    <rect x="22" y="142" width="68" height="24" rx="6" fill="#0B1120" stroke="#1E293B" />
+    <text x="56" y="158" text-anchor="middle" fill="#38BDF8" font-size="11" class="mono">React.js</text>
+    <rect x="96" y="142" width="46" height="24" rx="6" fill="#0B1120" stroke="#1E293B" />
+    <text x="119" y="158" text-anchor="middle" fill="#FACC15" font-size="11" class="mono">JS</text>
+    <rect x="148" y="142" width="72" height="24" rx="6" fill="#0B1120" stroke="#1E293B" />
+    <text x="184" y="158" text-anchor="middle" fill="#E2E8F0" font-size="11" class="mono">HTML/CSS</text>
+    <rect x="226" y="142" width="58" height="24" rx="6" fill="#0B1120" stroke="#1E293B" />
+    <text x="255" y="158" text-anchor="middle" fill="#94A3B8" font-size="11" class="mono">Vercel</text>
+    <text x="22" y="194" fill="#38BDF8" font-size="11.5" class="mono">PulyalaAjay/Zomato-Tasty-kitchens</text>
+  </g>
+  <rect x="2" y="2" width="302" height="211" rx="14" stroke="#1E293B" stroke-width="1.5" />
+
+  <!-- CARD 2: Waste Classification System -->
+  <g clip-path="url(#c2)">
+    <rect x="329" y="2" width="302" height="211" rx="14" fill="url(#cardBg)" />
+    <rect class="s2" x="329" y="2" width="140" height="2.5" fill="url(#beamEmerald)" />
+    <rect x="349" y="22" width="84" height="24" rx="12" fill="#064E3B" fill-opacity="0.55" stroke="#10B981" stroke-opacity="0.5" />
+    <circle cx="363" cy="34" r="3.5" fill="#10B981" class="dot" />
+    <text x="398" y="38" text-anchor="middle" fill="#6EE7B7" font-size="10.5" class="mono">ML MODEL</text>
+    <!-- Animated Classifier Icon -->
+    <g class="ico">
+      <rect x="571" y="20" width="40" height="40" rx="10" fill="#0B1120" stroke="#1E293B" />
+      <rect x="580" y="42" width="5" height="10" rx="1.5" fill="#10B981" />
+      <rect x="588" y="35" width="5" height="17" rx="1.5" fill="#38BDF8" />
+      <rect x="596" y="29" width="5" height="23" rx="1.5" fill="#A7F3D0" />
+    </g>
+    <text x="349" y="88" fill="#F8FAFC" font-size="17" class="ttl">Waste Classification ML</text>
+    <text x="349" y="114" fill="#94A3B8" font-size="12.5" class="sub">SVM + Random Forest + SMOTE + UI</text>
+    <rect x="349" y="142" width="60" height="24" rx="6" fill="#0B1120" stroke="#1E293B" />
+    <text x="379" y="158" text-anchor="middle" fill="#38BDF8" font-size="11" class="mono">Python</text>
+    <rect x="415" y="142" width="82" height="24" rx="6" fill="#0B1120" stroke="#1E293B" />
+    <text x="456" y="158" text-anchor="middle" fill="#6EE7B7" font-size="11" class="mono">Scikit-learn</text>
+    <rect x="503" y="142" width="54" height="24" rx="6" fill="#0B1120" stroke="#1E293B" />
+    <text x="530" y="158" text-anchor="middle" fill="#F59E0B" font-size="11" class="mono">TF</text>
+    <rect x="563" y="142" width="52" height="24" rx="6" fill="#0B1120" stroke="#1E293B" />
+    <text x="589" y="158" text-anchor="middle" fill="#F43F5E" font-size="11" class="mono">UI</text>
+    <text x="349" y="194" fill="#6EE7B7" font-size="11.5" class="mono">PulyalaAjay/waste-classification-ml</text>
+  </g>
+  <rect x="329" y="2" width="302" height="211" rx="14" stroke="#1E293B" stroke-width="1.5" />
+
+  <!-- CARD 3: Driver Drowsiness Detection -->
+  <g clip-path="url(#c3)">
+    <rect x="656" y="2" width="302" height="211" rx="14" fill="url(#cardBg)" />
+    <rect class="s3" x="656" y="2" width="140" height="2.5" fill="url(#beamViolet)" />
+    <rect x="676" y="22" width="90" height="24" rx="12" fill="#1E1B4B" fill-opacity="0.7" stroke="#818CF8" stroke-opacity="0.5" />
+    <circle cx="690" cy="34" r="3.5" fill="#818CF8" class="dot" />
+    <text x="728" y="38" text-anchor="middle" fill="#C4B5FD" font-size="10.5" class="mono">REAL-TIME</text>
+    <!-- Animated Eye Landmark Icon -->
+    <g>
+      <rect x="898" y="20" width="40" height="40" rx="10" fill="#0B1120" stroke="#1E293B" />
+      <path d="M906 40 Q918 28 930 40 Q918 52 906 40 Z" stroke="#818CF8" stroke-width="2" fill="none" class="eye" />
+      <circle cx="918" cy="40" r="3.5" fill="#38BDF8" />
+    </g>
+    <text x="676" y="88" fill="#F8FAFC" font-size="17" class="ttl">Driver Drowsiness AI</text>
+    <text x="676" y="114" fill="#94A3B8" font-size="12.5" class="sub">Facial landmarks + live audio alert</text>
+    <rect x="676" y="142" width="60" height="24" rx="6" fill="#0B1120" stroke="#1E293B" />
+    <text x="706" y="158" text-anchor="middle" fill="#38BDF8" font-size="11" class="mono">Python</text>
+    <rect x="742" y="142" width="74" height="24" rx="6" fill="#0B1120" stroke="#1E293B" />
+    <text x="779" y="158" text-anchor="middle" fill="#A5B4FC" font-size="11" class="mono">OpenCV</text>
+    <rect x="822" y="142" width="84" height="24" rx="6" fill="#0B1120" stroke="#1E293B" />
+    <text x="864" y="158" text-anchor="middle" fill="#E2E8F0" font-size="11" class="mono">MediaPipe</text>
+    <text x="676" y="194" fill="#A5B4FC" font-size="11" class="mono">Real-Time-Drowsiness-Detection</text>
+  </g>
+  <rect x="656" y="2" width="302" height="211" rx="14" stroke="#1E293B" stroke-width="1.5" />
+</svg>
